@@ -1,16 +1,32 @@
-## Hi there 👋
+<h2 align="center">⋆ Olá, eu sou a Nayara ⋆</h2>
+<p align="center">˚ ✦ ˚</p>
 
-<!--
-**nayara-code/nayara-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na **CESAR School**, em Recife, pelo programa **Embarque Digital**, no 2º período.
 
-Here are some ideas to get you started:
+Gosto de **engenharia de software** e tenho curiosidade por **inteligência artificial**. No momento, estudo principalmente **Python**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Aberta a oportunidades de **estágio**.
+
+### ✧ Formação
+
+- **Análise e Desenvolvimento de Sistemas** · CESAR School · Embarque Digital
+
+### ✧ Projetos
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [Sinalis CRUD](https://github.com/nayara-code/sinalis-crud) | CRUD do Sinalis, app de aprendizado de Libras, feito em grupo | Python |
+
+### ✧ Stack
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="36" alt="GitHub" />
+</p>
+
+### ✧ Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nayaracostancn)
+
+<p align="center">˚ ✦ ˚</p>
